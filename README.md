@@ -51,10 +51,6 @@ See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field and metric definitions.
 
 The original STEP files are not currently present in the local research archive used by the exporter. Add them before the public release and update `public/downloads/cad/cad_manifest.csv`.
 
-## Publication
-
-See [PUBLISHING_GUIDE_PT.md](PUBLISHING_GUIDE_PT.md) for the complete GitHub Pages and Zenodo workflow.
-
 ## Citation
 
 The final DOI and paper details must be inserted into `CITATION.cff` after the Zenodo record is reserved.

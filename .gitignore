@@ -6,3 +6,4 @@ test-artifacts/
 .claude/
 __pycache__/
 scripts/make_readme_gif.py
+PUBLISHING_GUIDE_PT.md
