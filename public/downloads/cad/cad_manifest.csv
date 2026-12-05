@@ -1,7 +1,7 @@
-phantom,format,obj_file,step_file,units,coordinate_note
-C1,2E_30,cad/C1/C1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
-C2,1E3_2E3_2D2,cad/C2/C2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
-C3,1E-2_1D1_2E1_3D-2,cad/C3/C3_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
-C4,1E-4_1D2_2E3_2D2,cad/C4/C4_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
-U1,FMA19667,cad/U1/U1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
-U2,VH_M_Urethra,cad/U2/U2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+phantom,format,obj_file,step_file,units,coordinate_note,source,source_url,source_license,attribution,modifications
+C1,2E_30,cad/C1/C1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,Synthetic phantom designed by the authors,,See DATA_LICENSE.md,,
+C2,1E3_2E3_2D2,cad/C2/C2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,Synthetic phantom designed by the authors,,See DATA_LICENSE.md,,
+C3,1E-2_1D1_2E1_3D-2,cad/C3/C3_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,Synthetic phantom designed by the authors,,See DATA_LICENSE.md,,
+C4,1E-4_1D2_2E3_2D2,cad/C4/C4_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,Synthetic phantom designed by the authors,,See DATA_LICENSE.md,,
+U1,FMA19667,cad/U1/U1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,"BodyParts3D, Database Center for Life Science (FMA19667, urethra)",https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),"BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International","Modified by the authors: urethra segment isolated, transformed and exported from Unity as OBJ"
+U2,VH_M_Urethra,cad/U2/U2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates,"HuBMAP CCF 3D Reference Object Library v1.2 (VH_M_Urethra), derived from the NLM Visible Human Male",https://github.com/hubmapconsortium/ccf-releases/tree/main/v1.2/models,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),"HuBMAP CCF 3D Reference Object Library (Browne K, Schlehlein H, Herr BW II, Quardokus E, Bueckle A, Börner K), based on the NLM Visible Human Male, licensed under CC BY 4.0","Modified by the authors: urethra segment isolated, transformed and exported from Unity as OBJ"

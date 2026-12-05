@@ -75,6 +75,37 @@ CAD_SOURCES = {
     else GT_ROOT / fmt / f"{fmt}_GT_1mm.obj"
     for phantom, fmt in FORMAT_BY_PHANTOM.items()
 }
+CC_BY_4 = "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+THIRD_PARTY_MODIFICATIONS = (
+    "Modified by the authors: urethra segment isolated, transformed and exported from Unity as OBJ"
+)
+# Provenance of the anatomically derived ground-truth models (CC BY 4.0 requires attribution).
+CAD_PROVENANCE = {
+    "U1": {
+        "source": "BodyParts3D, Database Center for Life Science (FMA19667, urethra)",
+        "source_url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+        "source_license": CC_BY_4,
+        "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+        "modifications": THIRD_PARTY_MODIFICATIONS,
+    },
+    "U2": {
+        "source": "HuBMAP CCF 3D Reference Object Library v1.2 (VH_M_Urethra), derived from the NLM Visible Human Male",
+        "source_url": "https://github.com/hubmapconsortium/ccf-releases/tree/main/v1.2/models",
+        "source_license": CC_BY_4,
+        "attribution": (
+            "HuBMAP CCF 3D Reference Object Library (Browne K, Schlehlein H, Herr BW II, Quardokus E, "
+            "Bueckle A, Börner K), based on the NLM Visible Human Male, licensed under CC BY 4.0"
+        ),
+        "modifications": THIRD_PARTY_MODIFICATIONS,
+    },
+}
+AUTHORS_PROVENANCE = {
+    "source": "Synthetic phantom designed by the authors",
+    "source_url": "",
+    "source_license": "See DATA_LICENSE.md",
+    "attribution": "",
+    "modifications": "",
+}
 METRIC_COLUMNS = {
     "median_mm": "pred_to_matched_gt_median",
     "rmse_mm": "pred_to_matched_gt_rmse",
@@ -464,13 +495,24 @@ def copy_cad_files(download_root: Path, include_cad: bool) -> list[dict[str, str
                 "step_file": "not_yet_provided",
                 "units": "mm",
                 "coordinate_note": "Unity-exported GT coordinates",
+                **CAD_PROVENANCE.get(phantom, AUTHORS_PROVENANCE),
             }
         )
     pd.DataFrame(rows).to_csv(cad_root / "cad_manifest.csv", index=False)
+    credits = "\n\n".join(
+        f"{phantom}: {item['source']}\n"
+        f"  Source: {item['source_url']}\n"
+        f"  Licence: {item['source_license']}\n"
+        f"  Attribution: {item['attribution']}\n"
+        f"  Changes: {item['modifications']}"
+        for phantom, item in CAD_PROVENANCE.items()
+    )
     (cad_root / "README.txt").write_text(
-        "The OBJ files are the currently available Unity-exported GT models.\n"
-        "Add the original STEP files here before the public release and update cad_manifest.csv.\n"
-        "Confirm redistribution rights for U1 and U2 before publishing.\n",
+        "Ground-truth models (OBJ, millimetres, Unity-exported coordinates).\n"
+        "C1-C4 are synthetic phantoms designed by the authors.\n"
+        "U1 and U2 are derived from third-party anatomical models:\n\n"
+        f"{credits}\n\n"
+        "The original sources do not endorse this work. See cad_manifest.csv for per-file details.\n",
         encoding="utf-8",
     )
     return rows

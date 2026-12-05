@@ -58,3 +58,12 @@ The final DOI and paper details must be inserted into `CITATION.cff` after the Z
 ## Licensing
 
 The source code is provided under the MIT License. Dataset and CAD redistribution must be approved by the authors and the owning institution before publication; see `DATA_LICENSE.md`.
+
+### Third-party models
+
+The anatomically derived phantoms U1 and U2 were modified by the authors (urethra segment isolated, transformed and exported from Unity as OBJ) from the following sources, both licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original sources do not endorse this work.
+
+- **U1**: [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) (FMA19667, urethra). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K. BodyParts3D: 3D structure database for anatomical concepts. *Nucleic Acids Res.* 2009;37:D782–D785.
+- **U2**: [HuBMAP CCF 3D Reference Object Library v1.2](https://github.com/hubmapconsortium/ccf-releases/tree/main/v1.2/models) (VH_M_Urethra), Browne K, Schlehlein H, Herr BW II, Quardokus E, Bueckle A, Börner K, based on the NLM Visible Human Male.
+
+Per-file provenance is listed in `public/downloads/cad/cad_manifest.csv`.
