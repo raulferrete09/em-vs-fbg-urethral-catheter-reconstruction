@@ -1,5 +1,11 @@
 # Interactive 3D Centerline Reconstruction Supplement
 
+<a href="https://raulferrete09.github.io/em-vs-fbg-urethral-catheter-reconstruction/">
+  <img src=".github/preview.gif" alt="Rotating 3D view of the C4 7-EM reconstruction coloured by pointwise error" width="640">
+</a>
+
+**[Open the interactive 3D viewer](https://raulferrete09.github.io/em-vs-fbg-urethral-catheter-reconstruction/)**: rotate, zoom and inspect the pointwise error of every phantom, system and acquisition.
+
 This repository contains the reproducibility dataset and interactive 3D pointwise-error viewer associated with the article *Shape Sensing for Urethral Catheter Reconstruction: A Comparative Analysis of Electromagnetic Tracking and Optical Fiber Sensing*.
 
 The viewer compares:
