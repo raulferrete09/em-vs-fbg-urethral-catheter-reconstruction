@@ -9,16 +9,19 @@
       "orcid": "0000-0001-6224-5597"
     },
     {
-      "name": "Morais, Pedro",
-      "affiliation": "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+      "name": "Moane, Siobhan",
+      "affiliation": "LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland",
+      "orcid": "0000-0001-9651-9162"
     },
     {
-      "name": "Moane, Siobhan",
-      "affiliation": "LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland"
+      "name": "Morais, Pedro",
+      "affiliation": "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal",
+      "orcid": "0000-0002-1995-7879"
     },
     {
       "name": "Vilaça, João L.",
-      "affiliation": "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+      "affiliation": "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal",
+      "orcid": "0000-0002-4196-5357"
     }
   ],
   "keywords": [
@@ -28,12 +31,6 @@
     "pointwise error",
     "medical navigation"
   ],
-  "license": "REPLACE_AFTER_INSTITUTIONAL_APPROVAL",
-  "related_identifiers": [
-    {
-      "identifier": "REPLACE_WITH_ARTICLE_DOI_OR_URL",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-article"
-    }
-  ]
+  "license": "cc-by-4.0",
+  "access_right": "open"
 }

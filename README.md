@@ -1,5 +1,7 @@
 # Interactive 3D Centerline Reconstruction Supplement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869734.svg)](https://doi.org/10.5281/zenodo.24869734)
+
 <a href="https://raulferrete09.github.io/em-vs-fbg-urethral-catheter-reconstruction/">
   <img src=".github/preview.gif" alt="Rotating 3D view of the C4 7-EM reconstruction coloured by pointwise error" width="640">
 </a>
@@ -43,21 +45,20 @@ npm run preview
 - `public/data/<phantom>/<system>/`: browser-ready aligned data.
 - `public/downloads/centerlines/`: reconstruction, matched GT, full GT and sensor CSV files.
 - `public/downloads/metrics/`: acquisition-level and summary metrics.
-- `public/downloads/cad/`: available Unity-exported GT OBJ models.
+- `public/downloads/cad/`: ground-truth phantom models (OBJ, millimetres).
 - `public/checksums.sha256`: file integrity manifest.
 - `public/data/export_validation.json`: automated scientific consistency checks.
 
 See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field and metric definitions.
 
-The original STEP files are not currently present in the local research archive used by the exporter. Add them before the public release and update `public/downloads/cad/cad_manifest.csv`.
-
 ## Citation
 
-The final DOI and paper details must be inserted into `CITATION.cff` after the Zenodo record is reserved.
+If you use this dataset or viewer, please cite the associated article and the archived dataset ([doi:10.5281/zenodo.24869734](https://doi.org/10.5281/zenodo.24869734), which always resolves to the latest version). Citation metadata is provided in [CITATION.cff](CITATION.cff) (GitHub: *Cite this repository*).
 
 ## Licensing
 
-The source code is provided under the MIT License. Dataset and CAD redistribution must be approved by the authors and the owning institution before publication; see `DATA_LICENSE.md`.
+- **Source code**: [MIT License](LICENSE).
+- **Data and models** (centerlines, metrics, ground-truth models and viewer data): [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [DATA_LICENSE.md](DATA_LICENSE.md).
 
 ### Third-party models
 

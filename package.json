@@ -1,7 +1,7 @@
 {
   "name": "centerline-error-explorer",
   "private": true,
-  "version": "1.0.0-draft",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "export:data": "python scripts/export_dataset.py",

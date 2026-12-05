@@ -492,7 +492,6 @@ def copy_cad_files(download_root: Path, include_cad: bool) -> list[dict[str, str
                 "phantom": phantom,
                 "format": FORMAT_BY_PHANTOM[phantom],
                 "obj_file": destination.relative_to(download_root).as_posix(),
-                "step_file": "not_yet_provided",
                 "units": "mm",
                 "coordinate_note": "Unity-exported GT coordinates",
                 **CAD_PROVENANCE.get(phantom, AUTHORS_PROVENANCE),
@@ -692,7 +691,7 @@ def main() -> None:
     cad_rows = copy_cad_files(download_root, include_cad=not args.no_cad)
     manifest = {
         "schema_version": "1.0",
-        "dataset_version": "1.0.0-draft",
+        "dataset_version": "1.0.1",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "title": "Interactive 3D centerline reconstruction error supplement",
         "units": "mm",
