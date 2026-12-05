@@ -33,7 +33,7 @@ Abrir o endereço apresentado pelo `npm run preview` e verificar:
 ## 3. Criar o repositório no GitHub
 
 1. Entrar em GitHub e selecionar **New repository**.
-2. Usar um nome como `centerline-reconstruction-supplement`.
+2. Usar o nome `em-vs-fbg-urethral-catheter-reconstruction`.
 3. Selecionar **Public**. O GitHub Pages ficará acessível publicamente.
 4. Não adicionar README ou licença pelo formulário, porque estes ficheiros já existem.
 5. Copiar o URL do repositório.
@@ -45,11 +45,10 @@ git init
 git add .
 git commit -m "Publish interactive centerline reconstruction supplement"
 git branch -M main
-git remote add origin https://github.com/UTILIZADOR/centerline-reconstruction-supplement.git
+git remote add origin https://github.com/raulferrete09/em-vs-fbg-urethral-catheter-reconstruction.git
 git push -u origin main
 ```
 
-Substituir `UTILIZADOR` pelo utilizador ou organização GitHub.
 
 ## 4. Ativar GitHub Pages
 
@@ -59,7 +58,7 @@ Substituir `UTILIZADOR` pelo utilizador ou organização GitHub.
 4. O endereço será semelhante a:
 
 ```text
-https://UTILIZADOR.github.io/centerline-reconstruction-supplement/
+https://raulferrete09.github.io/em-vs-fbg-urethral-catheter-reconstruction/
 ```
 
 Testar o endereço numa janela privada do browser.

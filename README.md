@@ -1,6 +1,6 @@
 # Interactive 3D Centerline Reconstruction Supplement
 
-This repository contains the reproducibility dataset and interactive 3D pointwise-error viewer associated with the centerline reconstruction study.
+This repository contains the reproducibility dataset and interactive 3D pointwise-error viewer associated with the article *Shape Sensing for Urethral Catheter Reconstruction: A Comparative Analysis of Electromagnetic Tracking and Optical Fiber Sensing*.
 
 The viewer compares:
 

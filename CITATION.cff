@@ -5,14 +5,41 @@ type: dataset
 version: "1.0.0-draft"
 date-released: 2026-12-05
 authors:
-  - family-names: Ribeiro
-    given-names: Raul
-    affiliation: Instituto Politecnico do Cavado e do Ave
-repository-code: "https://github.com/REPLACE_WITH_OWNER/centerline-reconstruction-supplement"
-url: "https://REPLACE_WITH_OWNER.github.io/centerline-reconstruction-supplement/"
+  - family-names: "Ribeiro"
+    given-names: "Raul Ferrete"
+    affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+    orcid: "https://orcid.org/0000-0001-6224-5597"
+  - family-names: "Morais"
+    given-names: "Pedro"
+    affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+  - family-names: "Moane"
+    given-names: "Siobhan"
+    affiliation: "LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland"
+  - family-names: "Vilaça"
+    given-names: "João L."
+    affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+repository-code: "https://github.com/raulferrete09/em-vs-fbg-urethral-catheter-reconstruction"
+url: "https://raulferrete09.github.io/em-vs-fbg-urethral-catheter-reconstruction/"
 keywords:
   - centerline reconstruction
   - electromagnetic tracking
   - optical fiber
   - pointwise error
   - medical navigation
+preferred-citation:
+  type: article
+  title: "Shape Sensing for Urethral Catheter Reconstruction: A Comparative Analysis of Electromagnetic Tracking and Optical Fiber Sensing"
+  authors:
+    - family-names: "Ribeiro"
+      given-names: "Raul Ferrete"
+      affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+      orcid: "https://orcid.org/0000-0001-6224-5597"
+    - family-names: "Morais"
+      given-names: "Pedro"
+      affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
+    - family-names: "Moane"
+      given-names: "Siobhan"
+      affiliation: "LIFE Research Institute, Department of Applied Science, TUS, Limerick, Ireland"
+    - family-names: "Vilaça"
+      given-names: "João L."
+      affiliation: "2Ai - Applied Artificial Intelligence Laboratory, School of Technology, Polytechnic University of Cávado and Ave (UPCA), Barcelos, Portugal; LASI - Intelligent Systems Associate Laboratory, Guimarães, Portugal"
