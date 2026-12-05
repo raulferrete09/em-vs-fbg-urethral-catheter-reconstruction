@@ -1,0 +1,18 @@
+{
+  "case_count": 80,
+  "expected_case_count": 80,
+  "maximum_metric_absolute_difference_mm": {
+    "median_mm": 4.933189412525962e-10,
+    "rmse_mm": 4.768183625714073e-10,
+    "p95_mm": 4.922862117950899e-10,
+    "chamfer_mm": 4.942632969573424e-10,
+    "hausdorff_mm": 4.763278660391279e-10
+  },
+  "maximum_canonical_frame_residual_mm": 0.01622357225718195,
+  "displayed_sensor_counts": {
+    "4-EM": 4,
+    "7-EM": 7,
+    "FBG": 0
+  },
+  "status": "passed"
+}

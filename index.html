@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Interactive 3D pointwise error maps for centerline reconstruction." />
+    <link rel="icon" href="data:," />
+    <title>Centerline reconstruction explorer</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Interactive article supplement</p>
+          <h1>Centerline reconstruction explorer</h1>
+        </div>
+        <div class="topbar-actions">
+          <span id="dataset-version" class="version-label"></span>
+          <a class="icon-action" href="./downloads/metrics/metrics_by_acquisition.csv" download title="Download metrics">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg><span>Metrics</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="controls" aria-label="Dataset controls">
+          <section class="control-section selection-grid">
+            <label>
+              <span>Phantom</span>
+              <select id="phantom-select"></select>
+            </label>
+            <label>
+              <span>System</span>
+              <select id="system-select"></select>
+            </label>
+            <label>
+              <span>Acquisition</span>
+              <select id="acquisition-select"></select>
+            </label>
+          </section>
+
+          <section class="control-section">
+            <div class="section-heading">View</div>
+            <div class="segmented" id="view-controls" role="group" aria-label="Camera view">
+              <button type="button" data-view="3d" class="active">3D</button>
+              <button type="button" data-view="xy">XY</button>
+              <button type="button" data-view="xz">XZ</button>
+              <button type="button" data-view="yz">YZ</button>
+            </div>
+          </section>
+
+          <section class="control-section visibility-controls">
+            <div class="section-heading">Geometry</div>
+            <button type="button" id="toggle-complete-gt" class="toggle-row" aria-pressed="true"><span class="checkbox-box"></span><span>Complete GT</span></button>
+            <button type="button" id="toggle-matched-gt" class="toggle-row" aria-pressed="true"><span class="checkbox-box"></span><span>Matched GT</span></button>
+            <button type="button" id="toggle-sensors" class="toggle-row" aria-pressed="true"><span class="checkbox-box"></span><span>Sensing locations</span></button>
+          </section>
+
+          <section class="control-section">
+            <div class="range-heading">
+              <label for="color-cap">Colour maximum</label>
+              <output id="color-cap-output"></output>
+            </div>
+            <input id="color-cap" type="range" min="0.5" max="10" step="0.1" />
+            <div class="colorbar" aria-label="Viridis pointwise error scale"></div>
+            <div class="colorbar-labels"><span>0 mm</span><span id="colorbar-max"></span></div>
+          </section>
+
+          <section class="control-section metrics-section">
+            <div class="section-heading">Published metrics</div>
+            <dl id="metrics-list"></dl>
+          </section>
+
+          <section class="control-section action-row">
+            <button type="button" id="reset-camera" class="command-button" title="Reset camera">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg><span>Reset</span>
+            </button>
+            <a id="download-case" class="command-button" download title="Download displayed case">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span>Case data</span>
+            </a>
+          </section>
+        </aside>
+
+        <section class="viewer-panel" aria-label="Interactive 3D reconstruction">
+          <div id="viewer"></div>
+          <div class="viewer-status">
+            <strong id="case-title"></strong>
+            <span id="case-note"></span>
+          </div>
+          <div id="tooltip" class="point-tooltip" hidden></div>
+          <div id="loading" class="loading-state">Loading dataset</div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

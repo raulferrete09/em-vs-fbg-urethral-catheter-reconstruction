@@ -1,0 +1,27 @@
+{
+  "title": "Interactive 3D Centerline Reconstruction Error Supplement",
+  "upload_type": "dataset",
+  "description": "Aligned centerlines, ground-truth models, acquisition-level metrics and an interactive 3D pointwise-error viewer for electromagnetic and optical-fibre reconstruction experiments.",
+  "creators": [
+    {
+      "name": "Ribeiro, Raul",
+      "affiliation": "Instituto Politecnico do Cavado e do Ave",
+      "orcid": "REPLACE_WITH_ORCID"
+    }
+  ],
+  "keywords": [
+    "centerline reconstruction",
+    "electromagnetic tracking",
+    "optical fiber",
+    "pointwise error",
+    "medical navigation"
+  ],
+  "license": "REPLACE_AFTER_INSTITUTIONAL_APPROVAL",
+  "related_identifiers": [
+    {
+      "identifier": "REPLACE_WITH_ARTICLE_DOI_OR_URL",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    }
+  ]
+}

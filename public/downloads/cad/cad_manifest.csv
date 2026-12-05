@@ -1,0 +1,7 @@
+phantom,format,obj_file,step_file,units,coordinate_note
+C1,2E_30,cad/C1/C1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+C2,1E3_2E3_2D2,cad/C2/C2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+C3,1E-2_1D1_2E1_3D-2,cad/C3/C3_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+C4,1E-4_1D2_2E3_2D2,cad/C4/C4_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+U1,FMA19667,cad/U1/U1_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates
+U2,VH_M_Urethra,cad/U2/U2_GT.obj,not_yet_provided,mm,Unity-exported GT coordinates

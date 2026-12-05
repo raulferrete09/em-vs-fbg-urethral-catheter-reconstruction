@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or viewer, please cite the associated article and archived dataset."
+title: "Interactive 3D Centerline Reconstruction Error Supplement"
+type: dataset
+version: "1.0.0-draft"
+date-released: 2026-12-05
+authors:
+  - family-names: Ribeiro
+    given-names: Raul
+    affiliation: Instituto Politecnico do Cavado e do Ave
+repository-code: "https://github.com/REPLACE_WITH_OWNER/centerline-reconstruction-supplement"
+url: "https://REPLACE_WITH_OWNER.github.io/centerline-reconstruction-supplement/"
+keywords:
+  - centerline reconstruction
+  - electromagnetic tracking
+  - optical fiber
+  - pointwise error
+  - medical navigation
